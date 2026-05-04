@@ -1,0 +1,258 @@
+@font-face {
+    font-family:"ROBOTO" ;
+    src: url(./fonts/Roboto-Italic-VariableFont_wdth\,wght.ttf) format(ROBOTO);
+}
+.container{
+    max-width: 100%;
+}
+.header-content{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 90px;
+}
+
+.card-1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 150px;
+    margin: 40px;
+}
+.card-1 h1{
+font-family: ROBOTO;
+font-weight: 400;
+font-size: 60px;
+line-height: 100%;
+letter-spacing: 0%;
+}
+.card-1 p{
+font-family: ROBOTO;
+font-weight: 400;
+font-size: 18px;
+line-height: 150%;
+letter-spacing: 0%;
+
+}
+.card-1_content button{
+    width: 255px;
+    height: 70px;
+    background-color: rgba(120, 117, 254, 1);
+}
+.card-2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 150px;
+    margin: 70px;
+}
+.card-2_box{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.card-1_content h1{
+font-family: ROBOTO;
+font-weight: 500;
+font-size: 18px;
+line-height: 150%;
+letter-spacing: 0%;
+}
+.card-2_content p{
+font-family: ROBOTO;
+font-weight: 400;
+font-size: 18px;
+line-height: 150%;
+letter-spacing: 0%;
+}
+.card-3_box{
+    display: flex;
+    align-items: center;
+   justify-content: center;
+   gap: 50px;
+}
+.card-3_content h2{
+font-family: ROBOTO;
+font-weight: 400;
+font-size: 40px;
+line-height: 100%;
+letter-spacing: 0%;
+}
+.card-2_content p{
+font-family: ROBOTO;
+font-weight: 400;
+font-size: 18px;
+line-height: 170%;
+letter-spacing: 0%;
+}
+.card-4{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 70px;
+}
+.card-4_content h2{
+font-family: ROBOTO;
+font-weight: 400;
+font-size: 30px;
+line-height: 100%;
+letter-spacing: 0%;
+}
+.card-4_content span{
+font-family: ROBOTO;
+font-weight: 400;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+}
+.card-4_content p{
+font-family: ROBOTO;
+font-weight: 400;
+font-size: 18px;
+line-height: 170%;
+letter-spacing: 0%;
+}
+.card-4_content a{
+font-family: ROBOTO;
+font-weight: 400;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 0%;
+}
+.card-5_content{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 100px;
+    gap: 70px;
+}
+.card-6{
+   display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 150px;
+}
+.card-6_info h1{
+font-family: ROBOTO;
+font-weight: 400;
+font-size: 40px;
+line-height: 100%;
+letter-spacing: 0%;
+}
+.card-6_info p{
+font-family: ROBOTO;
+font-weight: 400;
+font-size: 18px;
+line-height: 160%;
+letter-spacing: 0%;
+}
+.card-6_info button{
+    width: 255px;
+    height: 70px;
+    background-color: #7875FE;
+}
+.footer {
+width: 100%;
+height: 80px;
+background-color: #4C5866;
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 1200px;
+}
+
+
+
+
+
+
+@media (max-width: 768px) {
+
+    .header-content {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .card-1 {
+        flex-direction: column;
+        gap: 30px;
+        margin: 20px;
+        text-align: center;
+    }
+
+    .card-1 h1 {
+        font-size: 32px;
+    }
+
+    .card-1 p {
+        font-size: 16px;
+    }
+
+    .card-1_content button {
+        width: 100%;
+        height: 50px;
+    }
+
+    .card-2 {
+        flex-direction: column;
+        gap: 30px;
+        margin: 30px 20px;
+        text-align: center;
+    }
+
+    .card-3_box {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .card-3_content h2 {
+        font-size: 28px;
+        text-align: center;
+    }
+
+    .card-4 {
+        flex-direction: column;
+        gap: 30px;
+        text-align: center;
+    }
+
+    .card-4_content h2 {
+        font-size: 24px;
+    }
+
+    .card-4_content p {
+        font-size: 16px;
+    }
+
+    .card-5_content {
+        flex-direction: column;
+        gap: 30px;
+        margin: 40px 20px;
+    }
+
+    .card-6 {
+        flex-direction: column;
+        gap: 30px;
+        text-align: center;
+    }
+
+    .card-6_info h1 {
+        font-size: 28px;
+    }
+
+    .card-6_info p {
+        font-size: 16px;
+    }
+
+    .card-6_info button {
+        width: 100%;
+        height: 50px;
+    }
+
+    .footer {
+        flex-direction: column;
+        gap: 10px;
+        height: auto;
+        padding: 20px;
+    }
+}
